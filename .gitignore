@@ -23,6 +23,8 @@
 # misc
 .DS_Store
 *.pem
+*firebase-adminsdk*.json
+*.serviceaccount.json
 
 # debug
 npm-debug.log*
